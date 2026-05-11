@@ -18,7 +18,7 @@ class Config:
     UPLOAD_FOLDER = Path('uploads')
     MAX_CONTENT_LENGTH = 16 * 1024 * 1024  # 16MB
     ALLOWED_EXTENSIONS = {'png', 'jpg', 'jpeg', 'pdf', 'docx'}
-    GEMINI_MODEL = "gemini-2.0-flash"  # Updated to a stable model ID
+    GEMINI_MODEL = "gemini-2.5-flash"  # Updated to a stable model ID
 
 app = Flask(__name__)
 app.config.from_object(Config)
